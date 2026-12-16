@@ -15,8 +15,8 @@ Use it for property price monitoring, market analytics, investment sourcing or r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Zillow Property API](#zillow-property-api) | `/v2/zillow/property` | 3 | Extract full property details from a Zillow homedetails URL, including specs, photos, schools, tax history, and agent attribution. |
-| [Zillow Search API](#zillow-search-api) | `/v2/zillow/search` | 3 | Search Zillow listings from a search or map URL and retrieve prices, beds, baths, coordinates, and listing status. |
+| [Zillow Property API](#zillow-property-api) | `/v2/zillow/property` | 300 | Extract full property details from a Zillow homedetails URL, including specs, photos, schools, tax history, and agent attribution. |
+| [Zillow Search API](#zillow-search-api) | `/v2/zillow/search` | 300 | Search Zillow listings from a search or map URL and retrieve prices, beds, baths, coordinates, and listing status. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Extract full property details from a Zillow homedetails URL, including specs, photos, schools, tax history, and agent attribution.
 
-`GET | POST https://api.piloterr.com/v2/zillow/property` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/zillow/property` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -313,7 +313,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Zillow listings from a search or map URL and retrieve prices, beds, baths, coordinates, and listing status.
 
-`GET | POST https://api.piloterr.com/v2/zillow/search` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/zillow/search` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -548,7 +548,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/zillow/property` **3**, `/v2/zillow/search` **3**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/zillow/property` **300**, `/v2/zillow/search` **300**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Zillow API return?
 
